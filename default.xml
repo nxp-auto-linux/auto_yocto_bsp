@@ -8,7 +8,7 @@
   <remote fetch="https://github.com/nxp-qoriq" name="qoriq"/>
 
   <!-- The default revision and remote are applicable to the meta-alb layer -->
-  <default sync-j="2" revision="59b34593aa103a94a8cfbd8ceec8cc7b5450b0ba" remote="alb"/>
+  <default sync-j="2" revision="359b0df13d5719dd76b87117ee045d12a79edeef" remote="alb"/>
 
   <project name="meta-alb" path="sources/meta-alb">
     <copyfile dest="nxp-setup-alb.sh"    src="nxp-setup-alb.sh"/>
